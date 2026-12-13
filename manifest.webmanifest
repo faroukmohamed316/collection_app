@@ -1,0 +1,38 @@
+{
+  "name": "معرض كولكشن للأدوات المنزلية",
+  "short_name": "معرض كولكشن",
+  "description": "كاشير وفواتير ومخزن وحسابات — معرض كولكشن للأدوات المنزلية",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
+  "orientation": "any",
+  "background_color": "#f2f6f5",
+  "theme_color": "#0b3b33",
+  "categories": [
+    "business",
+    "productivity",
+    "finance"
+  ],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
